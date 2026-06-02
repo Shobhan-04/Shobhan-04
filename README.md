@@ -12,8 +12,6 @@ Email Me 👉 ✉️ **alamimran613@live.com** For Collaboration/Project or Anyt
 - 😄 **Pronouns:** He/Him
 - ⚡ **Fun fact:** I love turning innovative ideas into real-world AI applications
 
-## 🔗 I am a Content Creator. 😊😊
-
 ## 🏆 GitHub Trophies
 ![](https://github-profile-trophy.vercel.app/?username=Shobhan-04&theme=radical&no-frame=false&no-bg=true&margin-w=4)
 
