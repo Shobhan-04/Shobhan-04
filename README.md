@@ -1,7 +1,7 @@
 # 💫 Hi 👋, I'm Shobhan Satpathy
 **A passionate AI/ML Enthusiast | Full-Stack Developer | NLP & Generative AI Learner from India**
 
-Email Me 👉 ✉️ **alamimran613@live.com** For Collaboration/Project or Anything Else. 😊😊
+Email Me 👉 ✉️ **shobhansatpathy04@gmail.com** For Collaboration/Project or Anything Else. 😊😊
 
 - 🔭 **I’m currently working on:** AI-powered Student Productivity & Learning Projects, ML Projects, GenAI and NLP based Projects
 - 🌱 **I’m currently learning:** GenAI, NLP, AI/ML, BackEnd
