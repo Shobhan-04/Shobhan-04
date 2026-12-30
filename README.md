@@ -18,7 +18,7 @@ I'm a Computer Science undergraduate passionate about building practical softwar
 ## 🏆 GitHub Trophies
 ![](https://github-profile-trophy.vercel.app/?username=Shobhan-04&theme=radical&no-frame=false&no-bg=true&margin-w=4)
 
-## 🏆 GitHub Achievements
+## 🎖️ GitHub Achievements
 
 <p align="left">
   <a href="https://github.com/Shobhan-04?tab=achievements">
