@@ -19,7 +19,7 @@ I'm a Computer Science undergraduate passionate about building practical softwar
 ![](https://github-profile-trophy.vercel.app/?username=Shobhan-04&theme=radical&no-frame=false&no-bg=true&margin-w=4)
 
 ## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/shobhanengineer) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/shobhan_07) [![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:shobhansatpathy04@gmail.com) [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=flat&logo=vercel&logoColor=white)](https://shobhansatpathy.vercel.app)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/shobhanengineer) [![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:shobhansatpathy04@gmail.com) [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=flat&logo=vercel&logoColor=white)](https://shobhansatpathy.vercel.app)
 
 # 💻 Tech Stack:
 
